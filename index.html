@@ -121,7 +121,7 @@
                   <li>Ecological monitoring</li>
                   <li>Camera traps and Autonomous Recording Units</li>
                   <li>Phenology analysis</li>
-                  <li>Statisitcal Analyses</li>
+                  <li>Statistical analyses</li>
                   <li>Field data collection</li>
                 </ul>
               </div>
@@ -146,7 +146,6 @@
             </div>
             <p class="education-description">
               Coursework included: Ecology, Research Methods, Statistics, Human Osteology (Skeletal Pathology),  Biology of Human Skeletal Variability, Primatology
-             </p>
             </p>
           </div>
           <div class="education-card fade-in">
@@ -185,7 +184,7 @@
               Tool for analyzing alpine phenology camera data collected across Canada's mountain national parks.
               Developed reproducible workflows for processing PhenoCam time-series imagery and
               extracting seasonal parameters using CNN-based image segmentation and pixel analysis. 
-              To see an demo of the data visualization Streamlit web app, check out the link below.
+              Includes double-click launchers and a workflow wizard so the field team can run it without typing commands. The demo below shows the Streamlit Data Explorer: GAM curve fitting, seasonal parameters and year-to-year trends.
             </p>
             <div class="project-tags">
               <span class="tag">Python</span>
@@ -195,7 +194,7 @@
               <span class="tag">CNN / Image Segmentation</span>
             </div>
             <div class="project-links">
-              <button class="project-link project-demo-btn" onclick="openDemo('phenology')">View Streamlit app Demo →</button>
+              <button class="project-link project-demo-btn" onclick="openDemo('phenology')">View Streamlit App Demo →</button>
             </div>
           </article>
 
@@ -220,6 +219,29 @@
             </div>
             <div class="project-links">
               <button class="project-link project-demo-btn" onclick="openDemo('pika')">View Interactive Demo →</button>
+            </div>
+          </article>
+
+          <article class="project-card fade-in">
+            <div class="project-icon" aria-hidden="true">📷</div>
+            <h3>Timelapse Classification QA/QC</h3>
+            <p>
+              An R Shiny app the field team uses to check remote camera images after they have been
+              classified in Timelapse. It reads the folder's Timelapse database, runs nearly 30 checks
+              (count totals, missing tags, people with age/sex counts, bear colour, camera servicing,
+              missing noon images and more) and works out camera effort. Flagged images open in a
+              built-in viewer that steps through the whole episode, so tags can be fixed and saved
+              straight back to the database, with every change listed for review.
+            </p>
+            <div class="project-tags">
+              <span class="tag">R Shiny</span>
+              <span class="tag">QA/QC Pipelines</span>
+              <span class="tag">Camera Traps</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Ecological Monitoring</span>
+            </div>
+            <div class="project-links">
+              <button class="project-link project-demo-btn" onclick="openDemo('timelapse')">View Interactive Demo →</button>
             </div>
           </article>
 
@@ -271,18 +293,40 @@
           </article>
 
           <article class="project-card fade-in">
+            <div class="project-icon" aria-hidden="true">📍</div>
+            <h3>GPX Viewer</h3>
+            <p>
+              A single-page browser tool for checking GPS files after a field day. Load one or more
+              GPX, KML or KMZ files to see their tracks, routes and waypoints on a choice of base maps,
+              with distance, duration and elevation stats. Click anywhere to copy coordinates in
+              latitude/longitude or UTM, add, edit or delete waypoints, and export everything back
+              out as GPX or KML. Files never leave your computer.
+            </p>
+            <div class="project-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Leaflet</span>
+              <span class="tag">GPX / KML / KMZ</span>
+              <span class="tag">UTM Coordinates</span>
+              <span class="tag">Fieldwork</span>
+            </div>
+            <div class="project-links">
+              <a href="https://mclairewrazej-goatgirl.github.io/GPX-Viewer/" class="project-link" target="_blank" rel="noopener noreferrer">Live Demo →</a>
+              <a href="https://github.com/mclairewrazej-goatgirl/GPX-Viewer" class="project-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card fade-in">
             <div class="project-icon" aria-hidden="true">🚌</div>
             <h3>Commuter App</h3>
             <p>
               A custom web app for tracking commuting days. The app allows users to simply
               track which days they commuted into the office on their phone or computer and then 
-              helps populate a standarized commuting form at the end of each month or quarter. To 
+              helps populate a standardized commuting form at the end of each month or quarter. To 
               check out a demo of the app, follow the link below. 
             </p>
             <div class="project-tags">
-              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
               <span class="tag">Web App</span>
-              <span class="tag">Coummuting</span>
               <span class="tag">Vercel</span>
               <span class="tag">Supabase</span>
             </div>
@@ -383,6 +427,7 @@
               </div>
               <ul>
                 <li>Lead development of scalable data workflows, QA/QC systems, and data management for alpine phenology and pika monitoring projects</li>
+                <li>Built an R Shiny QA/QC app that checks remote camera classifications from Timelapse and lets staff fix tags directly in the image database</li>
                 <li>Build pipelines for PhenoCam image processing and time-series analysis</li>
                 <li>Trained and applied CNN-based image segmentation models for vegetation classification, integrating outputs into the PhenoAI phenology analysis workflow</li>
                 <li>Contributing to workflows within the PhenoAI package</li>
@@ -495,6 +540,18 @@
                 <li>Built a browser-based tool to look up the exact timestamp, distance, and elevation at any point along a recorded GPS activity</li>
                 <li>Wrote a custom in-browser parser for the binary FIT format alongside GPX parsing, with no server-side processing or file upload required</li>
                 <li>Implemented track smoothing for distance/elevation-gain calculations to match platforms like Strava more closely than raw point-to-point summation</li>
+              </ul>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-entry-header">
+                <div>
+                  <h4 class="resume-entry-org">GPX Viewer</h4>
+                  <p class="resume-entry-role">GPS File Viewer and Editor (Web App)</p>
+                </div>
+              </div>
+              <ul>
+                <li>Built a browser-based viewer for GPX, KML and KMZ files with multiple base maps, track statistics and coordinates in both lat/long and UTM</li>
+                <li>Added waypoint editing (by typing coordinates or clicking the map) and export to GPX or KML, all processed locally in the browser</li>
               </ul>
             </div>
           </div>
@@ -636,8 +693,8 @@
   </main>
 
   <!-- Phenology Demo Modal -->
-  <div id="modal-phenology" class="demo-modal" role="dialog" aria-modal="true" aria-label="Mountain Parks Phenology Dashboard Demo">
-    <div class="demo-modal-dialog st-modal-dialog">
+  <div id="modal-phenology" class="demo-modal" role="dialog" aria-modal="true" aria-label="Mountain Parks PhenoCam Data Explorer Demo">
+    <div class="demo-modal-dialog st-modal-dialog ph-modal-dialog">
       <button class="demo-modal-close" aria-label="Close demo">&times;</button>
       <div class="st-app">
 
@@ -650,216 +707,178 @@
         <div class="st-layout">
 
           <!-- Sidebar -->
-          <aside class="st-sidebar">
+          <aside class="st-sidebar ph-sidebar">
             <div class="st-sb-section">
               <div class="st-sb-heading">Data source</div>
-              <div class="st-file-drop">
-                <span class="st-file-icon">📁</span>
-                <span class="st-file-text">Upload CSV files</span>
-                <span class="st-file-hint">Demo data pre-loaded</span>
-              </div>
-              <div class="st-sb-subtext">Optional local CSV paths</div>
-              <div class="st-sb-textarea">outputs/vegetation_indices.csv</div>
+              <div class="st-sb-subtext" style="margin-top:0">Analyses folder</div>
+              <div class="st-sb-textarea">analyses</div>
+              <div class="st-sb-subtext">Years to load</div>
+              <div class="ph-load-years" id="ph-load-years"></div>
+              <details class="ph-sb-details">
+                <summary>Other ways to load data</summary>
+                <div class="st-file-drop" style="margin-top:6px">
+                  <span class="st-file-icon">📁</span>
+                  <span class="st-file-text">Upload CSV files</span>
+                  <span class="st-file-hint">or paste local file paths</span>
+                </div>
+              </details>
             </div>
             <div class="st-sb-divider"></div>
             <div class="st-sb-section">
-              <div class="st-sb-expander">
-                <span>▶</span> R package status
-              </div>
-              <div class="st-pkg-ok">✓ mgcv 1.9-1 · phenopix 2.4.2</div>
+              <div class="st-sb-heading">Sites and years</div>
+              <div class="st-sb-subtext" style="margin-top:0">Sites</div>
+              <div class="ph-chips" id="ph-site-chips"></div>
+              <div class="st-sb-subtext">Years</div>
+              <div class="ph-chips" id="ph-year-chips"></div>
+              <div class="st-sb-subtext">Click a chip to add or remove it.</div>
             </div>
-            <div class="st-sb-note">Demo only — synthetic data</div>
+            <div class="st-sb-note">Demo only: synthetic data, made-up sites</div>
           </aside>
 
           <!-- Main -->
-          <div class="st-main">
-            <div class="st-success-banner">✓ Loaded 1 file — 2,847 rows, 12 columns.</div>
+          <div class="st-main" id="ph-main">
+            <div class="st-success-banner" id="ph-banner"></div>
 
-            <!-- Controls row 1 -->
-            <div class="st-ctrl-row">
-              <div class="st-ctrl">
-                <label class="st-label">Sites</label>
-                <div class="st-multisel">
-                  <span class="st-chip">BNF_Meadow_01 ×</span>
-                  <span class="st-chip">YHO_Alpine_03 ×</span>
-                </div>
-              </div>
-              <div class="st-ctrl">
-                <label class="st-label">Years</label>
-                <div class="st-multisel">
-                  <span class="st-chip">2023 ×</span>
-                  <span class="st-chip">2024 ×</span>
-                </div>
-              </div>
-              <div class="st-ctrl">
-                <label class="st-label">X axis</label>
-                <select class="st-sel">
-                  <option selected>standard_doy</option>
-                  <option>date_numeric</option>
-                </select>
-              </div>
-              <div class="st-ctrl">
-                <label class="st-label">Y axis</label>
-                <select class="st-sel">
-                  <option selected>gcc</option>
-                  <option>rcc</option>
-                  <option>bcc</option>
-                </select>
-              </div>
+            <div class="st-tabs-bar" role="tablist" id="ph-main-tabs">
+              <button class="st-tab" data-target="ph-panel-data" role="tab">Data</button>
+              <button class="st-tab st-tab-active" data-target="ph-panel-gam" role="tab">GAM results</button>
+              <button class="st-tab" data-target="ph-panel-compare" role="tab">Compare methods</button>
             </div>
 
-            <!-- Controls row 2 -->
-            <div class="st-ctrl-row st-ctrl-row-2">
-              <div class="st-ctrl">
-                <label class="st-label">SnowFree threshold</label>
-                <div class="st-slider-row">
-                  <input type="range" class="st-slider" min="0" max="100" value="50" id="pheno-snow-thresh">
-                  <span class="st-slider-val" id="pheno-snow-val">0.50</span>
-                </div>
+            <!-- ===== DATA ===== -->
+            <div class="st-panel st-panel-hidden" id="ph-panel-data">
+              <p class="st-note">One row per image day from <code>&lt;year&gt;_all_sites_vegetation_indices.csv</code>. The default X axis is <code>standard_doy</code> and the Y axis is <code>gcc</code>.</p>
+              <div class="ph-cols">
+                <span>site</span><span>year</span><span>date</span><span>standard_doy</span><span>gcc</span><span>rcc</span><span>bcc</span><span>visible_veg_fraction</span><span>n_images</span>
               </div>
-              <div class="st-ctrl">
-                <label class="st-label">Plot mode</label>
-                <div class="st-radio-grp">
-                  <label class="st-radio-opt st-radio-active" id="pheno-mode-overlay">
-                    <input type="radio" name="pheno-plot-mode" value="overlay" checked> Overlay
-                  </label>
-                  <label class="st-radio-opt" id="pheno-mode-facet">
-                    <input type="radio" name="pheno-plot-mode" value="faceted"> Faceted
-                  </label>
-                </div>
-              </div>
-              <div class="st-ctrl">
-                <label class="st-label">Curve-fit aggregation</label>
-                <select class="st-sel" id="pheno-aggregation">
-                  <option>Raw image-level GCC</option>
-                  <option selected>3-day window, 90th percentile</option>
-                  <option>7-day window, 90th percentile</option>
-                  <option>15-day window, 90th percentile</option>
-                </select>
-              </div>
+              <div class="st-tbl-wrap" id="ph-preview-tbl"></div>
             </div>
 
-            <!-- Main tabs -->
-            <div class="st-tabs-bar" role="tablist">
-              <button class="st-tab st-tab-active" data-target="pheno-panel-autofit" role="tab">Autofit GAM</button>
-              <button class="st-tab" data-target="pheno-panel-compare" role="tab">Explore curve fitting methods</button>
-            </div>
+            <!-- ===== GAM RESULTS ===== -->
+            <div class="st-panel" id="ph-panel-gam">
+              <details class="ph-settings">
+                <summary>⚙ Fitting settings</summary>
+                <div class="ph-settings-body">
+                  <div class="st-gam-row">
+                    <div class="st-ctrl-sm"><label class="st-label-sm">Basis</label>
+                      <select class="st-sel-sm"><option selected>ts</option><option>tp</option><option>cr</option><option>cs</option></select></div>
+                    <div class="st-ctrl-sm"><label class="st-label-sm">k start</label><input type="number" class="st-num" value="10"></div>
+                    <div class="st-ctrl-sm"><label class="st-label-sm">k stop</label><input type="number" class="st-num" value="50"></div>
+                    <div class="st-ctrl-sm"><label class="st-label-sm">k step</label><input type="number" class="st-num" value="5"></div>
+                    <div class="st-ctrl-sm"><label class="st-label-sm">dev expl prop</label><input type="number" class="st-num" value="0.99" step="0.01"></div>
+                  </div>
+                  <div class="st-ctrl-row">
+                    <div class="st-ctrl">
+                      <label class="st-label">Curve-fit aggregation</label>
+                      <select class="st-sel">
+                        <option>Raw image-level GCC</option><option>Daily mean GCC</option>
+                        <option selected>3-day window, 90th percentile</option>
+                        <option>4-day window, 90th percentile</option><option>5-day window, 90th percentile</option>
+                        <option>7-day window, 90th percentile</option><option>15-day window, 90th percentile</option>
+                      </select>
+                    </div>
+                    <div class="st-ctrl">
+                      <label class="st-label">SOS and EOS logic</label>
+                      <select class="st-sel">
+                        <option selected>Curve shape</option>
+                        <option>Relative threshold seasonal amplitude 10%</option>
+                        <option>Relative threshold seasonal amplitude 25%</option>
+                        <option>Relative threshold seasonal amplitude 50%</option>
+                      </select>
+                    </div>
+                    <div class="st-ctrl">
+                      <label class="st-label">SnowFree threshold</label>
+                      <div class="st-slider-row">
+                        <input type="range" class="st-slider" min="20" max="80" value="50" id="ph-snow-thresh">
+                        <span class="st-slider-val" id="ph-snow-val">0.50</span>
+                      </div>
+                    </div>
+                  </div>
+                  <label class="st-toggle-lbl"><input type="checkbox" id="ph-leave-snow"> Leave mostly-snow days out of the fit (minimum visible vegetation 0.5)</label>
+                </div>
+              </details>
 
-            <!-- ===== AUTOFIT GAM PANEL ===== -->
-            <div class="st-panel" id="pheno-panel-autofit">
-              <div class="st-gam-row">
-                <div class="st-ctrl-sm">
-                  <label class="st-label-sm">Basis</label>
-                  <select class="st-sel-sm"><option selected>ts</option><option>tp</option><option>cr</option><option>cs</option></select>
-                </div>
-                <div class="st-ctrl-sm">
-                  <label class="st-label-sm">k start</label>
-                  <input type="number" class="st-num" value="10" min="3" max="200">
-                </div>
-                <div class="st-ctrl-sm">
-                  <label class="st-label-sm">k stop</label>
-                  <input type="number" class="st-num" value="50" min="3" max="200">
-                </div>
-                <div class="st-ctrl-sm">
-                  <label class="st-label-sm">k step</label>
-                  <input type="number" class="st-num" value="5" min="1">
-                </div>
-                <div class="st-ctrl-sm">
-                  <label class="st-label-sm">dev expl prop</label>
-                  <input type="number" class="st-num" value="0.99" step="0.01" min="0.5" max="1.0">
-                </div>
-              </div>
-              <div class="st-ctrl" style="margin-bottom:10px">
-                <label class="st-label">SOS and EOS logic</label>
-                <select class="st-sel" id="pheno-sos-logic">
-                  <option selected>Curve shape</option>
-                  <option>Relative threshold seasonal amplitude 10%</option>
-                  <option>Relative threshold seasonal amplitude 25%</option>
-                  <option>Relative threshold seasonal amplitude 50%</option>
-                </select>
-              </div>
-
-              <!-- Sub-tabs -->
               <div class="st-subtabs-bar" role="tablist">
-                <button class="st-subtab st-subtab-active" data-subtarget="pheno-sub-plots" role="tab">Plots</button>
-                <button class="st-subtab" data-subtarget="pheno-sub-metrics" role="tab">Final Fit Metrics</button>
-                <button class="st-subtab" data-subtarget="pheno-sub-k" role="tab">K Comparison</button>
-                <button class="st-subtab" data-subtarget="pheno-sub-seasonal" role="tab">Seasonal Parameters</button>
-                <button class="st-subtab" data-subtarget="pheno-sub-preview" role="tab">Preview</button>
+                <button class="st-subtab st-subtab-active" data-subtarget="ph-sub-plot" role="tab">Plot</button>
+                <button class="st-subtab" data-subtarget="ph-sub-seasonal" role="tab">Seasonal Parameters</button>
+                <button class="st-subtab" data-subtarget="ph-sub-trends" role="tab">Trends</button>
+                <button class="st-subtab" data-subtarget="ph-sub-details" role="tab">Fit details</button>
               </div>
 
-              <!-- Sub-panel: Plots -->
-              <div class="st-subpanel st-subpanel-active" id="pheno-sub-plots">
-                <div class="st-chart-wrap">
-                  <svg id="pheno-gam-svg" viewBox="0 0 700 248" class="pheno-svg" aria-label="GAM GCC time series"></svg>
-                  <div id="pheno-gam-legend" class="st-legend"></div>
+              <!-- Plot -->
+              <div class="st-subpanel st-subpanel-active" id="ph-sub-plot">
+                <div class="ph-plot-opts">
+                  <span class="st-label">Panels</span>
+                  <div class="st-radio-grp" id="ph-panels-grp">
+                    <label class="st-radio-opt st-radio-active" data-panels="site">One per site</label>
+                    <label class="st-radio-opt" data-panels="one">All in one</label>
+                  </div>
+                  <span class="st-note">Colour by year. Click a year in the legend to hide or show it.</span>
                 </div>
+                <div class="ph-panels" id="ph-panels"></div>
+                <div id="ph-legend" class="st-legend"></div>
                 <div class="st-dl-row">
                   <button class="st-dl-btn">⬇ Download plot as PNG</button>
                   <button class="st-dl-btn">⬇ Download plot as HTML</button>
                 </div>
-                <p class="st-note">Download destination is controlled by your browser settings.</p>
               </div>
 
-              <!-- Sub-panel: Final Fit Metrics -->
-              <div class="st-subpanel" id="pheno-sub-metrics">
-                <div class="st-tbl-wrap" id="pheno-metrics-tbl"></div>
-                <button class="st-dl-btn">⬇ Download final selected-k summary CSV</button>
+              <!-- Seasonal parameters -->
+              <div class="st-subpanel" id="ph-sub-seasonal">
+                <p class="st-note">Day of year for each parameter, from the final fitted GAM curve. LOS = SnowCover − SnowFree. IVI = area under the curve between SnowFree and SnowCover.</p>
+                <div class="st-tbl-wrap" id="ph-seasonal-tbl"></div>
+                <div class="st-dl-row">
+                  <button class="st-dl-btn">⬇ Download seasonal parameters for all site-years (CSV)</button>
+                  <button class="st-dl-btn">⬇ Download everything (zip)</button>
+                </div>
               </div>
 
-              <!-- Sub-panel: K Comparison -->
-              <div class="st-subpanel" id="pheno-sub-k">
-                <p class="st-note" style="margin-bottom:8px">Comparison table columns: k, basis, edf, ref_df, F_value, p_value, adj_r_sq, dev_expl, reml_score, scale, sp, k_index, k_p_value, max_dev_expl, within_threshold.</p>
-                <div class="st-tbl-wrap" id="pheno-k-tbl"></div>
-                <button class="st-dl-btn">⬇ Download full k comparison CSV</button>
+              <!-- Trends -->
+              <div class="st-subpanel" id="ph-sub-trends">
+                <div class="ph-trend-opts">
+                  <div class="st-ctrl">
+                    <span class="st-label">Leave out years</span>
+                    <div class="ph-leaveout" id="ph-leaveout"></div>
+                  </div>
+                </div>
+                <div class="ph-warn" id="ph-snowfree-warn"></div>
+                <div class="ph-trends" id="ph-trends"></div>
+                <div class="ph-corr-head">
+                  <strong>How the parameters relate</strong>
+                  <select class="st-sel-sm" id="ph-corr-method"><option selected>Spearman</option><option>Pearson</option></select>
+                  <label class="st-toggle-lbl"><input type="checkbox" id="ph-within" checked> Compare years within each site</label>
+                </div>
+                <div class="ph-corr-wrap">
+                  <svg id="ph-corr" class="ph-corr" viewBox="0 0 330 300" aria-label="Correlation heatmap"></svg>
+                  <div class="st-tbl-wrap" id="ph-trend-summary"></div>
+                </div>
+                <p class="st-note">With only a few site-years, a correlation means little unless it is strong. Strongly correlated pairs carry mostly the same information, so pick one or two parameters to model.</p>
               </div>
 
-              <!-- Sub-panel: Seasonal Parameters -->
-              <div class="st-subpanel" id="pheno-sub-seasonal">
-                <p class="st-note" style="margin-bottom:8px">Seasonal timing parameters derived from the final fitted GAM curve. IVI = Integrated Vegetation Index (AUC between SnowFree and SnowCover).</p>
-                <div class="st-tbl-wrap" id="pheno-seasonal-tbl"></div>
-                <button class="st-dl-btn">⬇ Download seasonal parameters CSV</button>
-              </div>
-
-              <!-- Sub-panel: Preview -->
-              <div class="st-subpanel" id="pheno-sub-preview">
-                <div class="st-tbl-wrap" id="pheno-preview-tbl"></div>
+              <!-- Fit details -->
+              <div class="st-subpanel" id="ph-sub-details">
+                <p class="st-note"><strong>Final fit metrics</strong> (one row per site-year)</p>
+                <div class="st-tbl-wrap" id="ph-metrics-tbl"></div>
+                <p class="st-note" style="margin-top:6px"><strong>k comparison</strong> for BNF_Meadow_01 | 2025. The smallest k that reaches 99% of the best deviance explained is selected.</p>
+                <div class="st-tbl-wrap" id="ph-k-tbl"></div>
               </div>
             </div>
 
-            <!-- ===== COMPARE PANEL ===== -->
-            <div class="st-panel st-panel-hidden" id="pheno-panel-compare">
-              <p class="st-note" style="margin-bottom:10px">Compare GAM (mgcv), Phenopix spline, and double logistic (Savitzky–Golay smoothing → Beck fit) workflows on the same dataset.</p>
+            <!-- ===== COMPARE METHODS ===== -->
+            <div class="st-panel st-panel-hidden" id="ph-panel-compare">
+              <p class="st-note">Compare the GAM (mgcv) with a Phenopix spline and a double logistic fit (Savitzky–Golay smoothing, then Beck) on one site-year. GAM is the method used for the exported seasonal parameters; the others are for exploring.</p>
               <div class="st-compare-toggles">
-                <label class="st-toggle-lbl"><input type="checkbox" id="cmp-gam" checked> Compare GAM (mgcv)</label>
-                <label class="st-toggle-lbl"><input type="checkbox" id="cmp-spline" checked> Compare Phenopix spline</label>
-                <label class="st-toggle-lbl"><input type="checkbox" id="cmp-dl" checked> Compare double logistic + SG</label>
-                <div class="st-ctrl-sm" style="margin-left:auto">
-                  <label class="st-label-sm">Spline TRS threshold</label>
-                  <input type="number" class="st-num" value="0.50" step="0.05" min="0.05" max="0.95" id="cmp-trs">
-                </div>
+                <label class="st-toggle-lbl"><input type="checkbox" class="ph-cmp" data-m="0" checked> GAM (mgcv)</label>
+                <label class="st-toggle-lbl"><input type="checkbox" class="ph-cmp" data-m="1" checked> Phenopix spline</label>
+                <label class="st-toggle-lbl"><input type="checkbox" class="ph-cmp" data-m="2" checked> Double logistic + SG</label>
+                <button class="tl-btn tl-btn-success" id="ph-run-cmp" style="margin-left:auto">▶ Run comparison</button>
               </div>
-              <div class="st-tabs-bar" role="tablist" style="margin-top:10px">
-                <button class="st-tab st-tab-active" data-target="cmp-panel-plots" role="tab">Plots</button>
-                <button class="st-tab" data-target="cmp-panel-metrics" role="tab">Metrics</button>
-                <button class="st-tab" data-target="cmp-panel-preview" role="tab">Preview data</button>
-              </div>
-              <div class="st-panel" id="cmp-panel-plots">
+              <div id="ph-cmp-out" hidden>
                 <div class="st-chart-wrap">
-                  <svg id="pheno-cmp-svg" viewBox="0 0 700 248" class="pheno-svg" aria-label="Curve method comparison"></svg>
-                  <div id="pheno-cmp-legend" class="st-legend"></div>
+                  <svg id="ph-cmp-svg" viewBox="0 0 700 250" class="pheno-svg" aria-label="Curve method comparison"></svg>
+                  <div id="ph-cmp-legend" class="st-legend"></div>
                 </div>
-                <div class="st-dl-row">
-                  <button class="st-dl-btn">⬇ Download comparison plot as PNG</button>
-                  <button class="st-dl-btn">⬇ Download comparison plot as HTML</button>
-                </div>
-              </div>
-              <div class="st-panel st-panel-hidden" id="cmp-panel-metrics">
-                <div class="st-tbl-wrap" id="cmp-metrics-tbl"></div>
-                <button class="st-dl-btn" style="margin-top:8px">⬇ Download comparison metrics CSV</button>
-              </div>
-              <div class="st-panel st-panel-hidden" id="cmp-panel-preview">
-                <div class="st-tbl-wrap" id="cmp-preview-tbl"></div>
+                <div class="st-tbl-wrap" id="ph-cmp-tbl" style="margin-top:8px"></div>
               </div>
             </div>
 
@@ -1106,6 +1125,139 @@
     </div>
   </div>
 
+  <!-- Timelapse Classification QA/QC Demo Modal -->
+  <div id="modal-timelapse" class="demo-modal" role="dialog" aria-modal="true" aria-label="Timelapse Classification QA/QC Demo">
+    <div class="demo-modal-dialog st-modal-dialog tl-modal-dialog">
+      <button class="demo-modal-close" aria-label="Close demo">&times;</button>
+      <div class="st-app">
+
+        <div class="st-topbar">
+          <span class="st-topbar-title">📷 Timelapse Classification QA/QC</span>
+          <span class="demo-badge">Interactive Demo</span>
+        </div>
+
+        <div class="st-layout">
+
+          <!-- Sidebar -->
+          <aside class="st-sidebar tl-sidebar">
+            <div class="st-sb-section">
+              <button class="tl-sb-btn tl-sb-btn-primary" id="tl-browse">📂 Choose .ddb file…</button>
+              <div class="st-sb-subtext" style="margin-top:0">Pick the .ddb in the folder you classified.</div>
+              <button class="tl-sb-btn" id="tl-rerun">↻ Re-run checks</button>
+              <div class="st-pkg-ok">✓ Read 31 fields and 11 dropdown lists from the Timelapse template.</div>
+            </div>
+            <div class="tl-sb-warn">
+              <strong>Before editing:</strong> close this folder in Timelapse. Saving changes only the fields you edit;
+              everything else in the .ddb stays as it was.
+            </div>
+            <div class="st-sb-section">
+              <button class="tl-sb-btn" id="tl-download">⬇ Download issues (CSV)</button>
+              <button class="tl-sb-btn tl-hidden" id="tl-review-changes">✎ Review changes</button>
+            </div>
+            <div class="st-sb-note">Demo only: made-up data and drawn images</div>
+          </aside>
+
+          <!-- Main -->
+          <div class="st-main" id="tl-main">
+            <p class="st-note tl-path">🗄 C:\Cameras\2026\DEMO-07 Jul-Sep\TimelapseData.ddb</p>
+
+            <div class="tl-valueboxes" id="tl-valueboxes"></div>
+            <p class="st-note"><strong>Location:</strong> DEMO-07 &nbsp;·&nbsp; <strong>Classifier:</strong> AB</p>
+
+            <div class="tl-card">
+              <div class="tl-card-header">
+                <span>📅 Camera effort</span>
+                <span class="st-note">Jul 02, 2026 to Sep 14, 2026</span>
+              </div>
+              <div class="tl-effort">
+                <div class="tl-effort-stat"><div class="tl-effort-num">75</div><div>Total days</div><div class="st-note">first to last image</div></div>
+                <div class="tl-effort-stat"><div class="tl-effort-num">73</div><div>Noon timelapse images</div><div class="st-note tl-warn-text">2 days with no noon image</div></div>
+                <div class="tl-effort-stat"><div class="tl-effort-num">3</div><div>Days camera obscured</div><div class="st-note">3 CameraObscured tags</div></div>
+                <div class="tl-effort-stat tl-effort-total"><div class="tl-effort-num">72</div><div><strong>Camera effort (days)</strong></div><div class="st-note">75 total − 3 obscured</div></div>
+              </div>
+            </div>
+
+            <div class="st-tabs-bar" role="tablist">
+              <button class="st-tab st-tab-active" data-target="tl-panel-checks" role="tab">Checks</button>
+              <button class="st-tab" data-target="tl-panel-review" role="tab">Review classifications</button>
+              <button class="st-tab" data-target="tl-panel-changes" role="tab" id="tl-changes-tab">Changes</button>
+            </div>
+
+            <div class="st-panel" id="tl-panel-checks">
+              <div id="tl-checks"></div>
+            </div>
+
+            <div class="st-panel st-panel-hidden" id="tl-panel-review">
+              <div class="st-ctrl-row">
+                <div class="st-ctrl">
+                  <label class="st-label" for="tl-review-species">Species</label>
+                  <select class="st-sel" id="tl-review-species"></select>
+                </div>
+                <div class="st-ctrl">
+                  <span class="st-label">One row per</span>
+                  <div class="st-radio-grp" id="tl-review-mode">
+                    <label class="st-radio-opt st-radio-active" data-mode="image">Classified image</label>
+                    <label class="st-radio-opt" data-mode="episode">Episode</label>
+                  </div>
+                </div>
+                <div class="st-ctrl" style="justify-content:flex-end">
+                  <label class="st-toggle-lbl"><input type="checkbox" id="tl-review-flagged"> Only images with issues</label>
+                </div>
+              </div>
+              <p class="st-note">Click a row to open its images. Previous / Next in the viewer follow the rows in the order shown.</p>
+              <div class="st-tbl-wrap" id="tl-review-tbl"></div>
+            </div>
+
+            <div class="st-panel st-panel-hidden" id="tl-panel-changes">
+              <div id="tl-changes"></div>
+            </div>
+          </div><!-- /.st-main -->
+        </div><!-- /.st-layout -->
+
+        <!-- Image viewer (opens over the app) -->
+        <div class="tl-viewer" id="tl-viewer" hidden>
+          <div class="tl-viewer-box">
+            <div class="tl-viewer-head">
+              <span id="tl-viewer-title"></span>
+              <span class="st-note" id="tl-viewer-pos"></span>
+            </div>
+            <div class="tl-viewer-body">
+              <div class="tl-viewer-left">
+                <div class="tl-img-wrap">
+                  <button class="tl-img-arrow tl-img-prev" id="tl-ep-prev" aria-label="Previous image in episode">‹</button>
+                  <svg id="tl-img" class="tl-img" viewBox="0 0 640 400" role="img" aria-label="Drawn camera trap image"></svg>
+                  <button class="tl-img-arrow tl-img-next" id="tl-ep-next" aria-label="Next image in episode">›</button>
+                </div>
+                <div class="tl-strip" id="tl-strip"></div>
+              </div>
+              <div class="tl-viewer-right">
+                <div id="tl-viewer-flags"></div>
+                <form id="tl-form" class="tl-form" autocomplete="off"></form>
+                <div class="tl-unsaved" id="tl-unsaved" hidden>
+                  You have unsaved changes on this image.
+                  <div class="tl-unsaved-btns">
+                    <button type="button" class="tl-btn tl-btn-success" data-unsaved="save">Save changes</button>
+                    <button type="button" class="tl-btn" data-unsaved="discard">Discard changes and leave</button>
+                    <button type="button" class="tl-btn" data-unsaved="keep">Keep editing</button>
+                  </div>
+                </div>
+                <button type="button" class="tl-btn tl-btn-success tl-save" id="tl-save">Save changes</button>
+                <div class="tl-saved-msg" id="tl-saved-msg" hidden></div>
+              </div>
+            </div>
+            <div class="tl-viewer-foot">
+              <button type="button" class="tl-btn" id="tl-prev">‹ Previous</button>
+              <button type="button" class="tl-btn" id="tl-next">Next ›</button>
+              <button type="button" class="tl-btn tl-btn-danger-outline" id="tl-next-issue">Jump to next issue »</button>
+              <button type="button" class="tl-btn" id="tl-close" style="margin-left:auto">Close</button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.st-app -->
+    </div>
+  </div>
+
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
     <button class="lightbox-close" aria-label="Close photo">&times;</button>
     <img class="lightbox-img" src="" alt="">
@@ -1119,5 +1271,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="js/main.js"></script>
+  <script src="js/phenology-demo.js"></script>
+  <script src="js/timelapse-demo.js"></script>
 </body>
 </html>
