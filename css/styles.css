@@ -2593,3 +2593,36 @@ body {
   .tl-modal-dialog .st-main, .ph-modal-dialog .st-main { overflow: visible; }
   .tl-modal-dialog .st-topbar .demo-badge, .ph-modal-dialog .st-topbar .demo-badge { display: none; }
 }
+
+/* === Tidier projects / about / resume === */
+.projects-group-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 8px 0 4px;
+}
+.projects-group-desc { color: var(--text-muted); margin-bottom: 20px; }
+.projects-grid + .projects-group-title { margin-top: 56px; }
+.project-card { scroll-margin-top: 90px; }
+.project-card > p { margin-bottom: 10px; }
+.project-more { margin-bottom: 18px; }
+.project-more summary {
+  cursor: pointer;
+  color: var(--primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  list-style: none;
+}
+.project-more summary::-webkit-details-marker { display: none; }
+.project-more summary::after { content: ' ▾'; }
+.project-more[open] summary::after { content: ' ▴'; }
+.project-more p { margin: 8px 0 0; font-size: 0.9rem; }
+.about-short { max-width: 760px; }
+.resume-project-list { padding-left: 18px; color: var(--text-muted); line-height: 1.7; }
+.resume-project-list a, .resume-entry a { color: var(--primary); font-weight: 600; text-decoration: none; }
+.resume-project-list a:hover, .resume-entry a:hover { color: var(--accent); }
+@media print {
+  .project-more { display: none; }
+}
+.project-card > p { flex-grow: 0; }
+.project-more { flex-grow: 1; }

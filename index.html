@@ -21,7 +21,6 @@
       </button>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#resume">Resume</a></li>
         <li><a href="#photos">Photos</a></li>
@@ -59,324 +58,196 @@
     <section id="about" class="about section">
       <div class="container">
         <h2 class="section-title fade-in">About Me</h2>
-        <div class="about-grid">
-          <div class="about-text fade-in">
-            <p>
-              I'm an ecological data analyst working with Parks Canada on ecological monitoring programs
-              in the mountain national parks. My work sits at the intersection of field ecology and data
-              science — collecting environmental data, then building the tools to make sense of it.
-            </p>
-            <p>
-              I'm particularly passionate about data management workflows and creating user-friendly tools
-              that make complex analyses more accessible. I am highly confident in using AI tools in my development process
-              to build robust data pipelines, R Shiny, Streamlit, web, and mobile applications, and machine learning workflows.
-            </p>
-            <p>
-              Outside of work, I apply the same data-driven approach to ultra marathon training. Recently I created mobile and
-              web apps to track my training and plan for races so that I have customized tools that work for my support 
-              crew and me. 
-            </p>
-          </div>
-          <div class="about-skills fade-in">
-            <h3>Skills &amp; Tools</h3>
-            <div class="skills-grid">
-              <div class="skill-group">
-                <h4>Languages</h4>
-                <ul>
-                  <li>Python</li>
-                  <li>R</li>
-                  <li>HTML/CSS</li>
-                  <li>JavaScript</li>
-                  <li>TypeScript</li>
-                </ul>
-              </div>
-              <div class="skill-group">
-                <h4>Data &amp; ML</h4>
-                <ul>
-                  <li>Pandas / NumPy</li>
-                  <li>Streamlit</li>
-                  <li>R Shiny</li>
-                  <li>CNNs / Deep Learning</li>
-                  <li>Image Segmentation</li>
-                </ul>
-              </div>
-              <div class="skill-group">
-                <h4>Tooling</h4>
-                <ul>
-                  <li>Git / GitHub</li>
-                  <li>Data visualization</li>
-                  <li>Workflow automation</li>
-                  <li>React Native / Expo</li>
-                  <li>Firebase and Supabase</li>
-                  <li>AI-assisted development</li>
-                </ul>
-              </div>
-              <div class="skill-group">
-                <h4>Domain</h4>
-                <ul>
-                  <li>Ecological monitoring</li>
-                  <li>Camera traps and Autonomous Recording Units</li>
-                  <li>Phenology analysis</li>
-                  <li>Statistical analyses</li>
-                  <li>Field data collection</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+        <div class="about-text about-short fade-in">
+          <p>
+            I'm an ecological data analyst with Parks Canada, working on monitoring programs in the mountain
+            national parks. I collect environmental data in the field and build the tools that make sense of it:
+            data pipelines, QA/QC apps in R Shiny and Streamlit, machine learning workflows, and web and mobile
+            apps, often developed with AI tools. Outside of work I bring the same approach to ultra running,
+            with apps for my own training and race crews.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Education -->
-    <section id="education" class="education section">
-      <div class="container">
-        <h2 class="section-title fade-in">Education</h2>
-        <div class="education-grid">
-          <div class="education-card fade-in">
-            <div class="education-card-header">
-              <div class="education-icon" aria-hidden="true">🎓</div>
-              <div class="education-meta">
-                <h3>BSc Anthropology</h3>
-                <p class="education-institution">University of Victoria (Completed June 2019)</p>
-              </div>
-            </div>
-            <p class="education-description">
-              Coursework included: Ecology, Research Methods, Statistics, Human Osteology (Skeletal Pathology),  Biology of Human Skeletal Variability, Primatology
-            </p>
-          </div>
-          <div class="education-card fade-in">
-            <div class="education-card-header">
-              <div class="education-icon" aria-hidden="true">🎓</div>
-              <div class="education-meta">
-                <h3>MSc Forestry (Honours)</h3>
-                <p class="education-institution">University of British Columbia (Completed June 2024)</p>
-              </div>
-            </div>
-            <p class="education-description">
-              My research investigated the impacts of recreational disturbance on mountain goats
-              in Banff and Yoho national parks. I used camera traps to document behavioural
-              responses and analyzed stress hormones extracted from mountain goat hair to assess
-              physiological impacts.
-            </p>
-            <a href="https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0444032"
-               class="thesis-link" target="_blank" rel="noopener noreferrer">
-              Read MSc Thesis →
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- Projects -->
     <section id="projects" class="projects section">
       <div class="container">
         <h2 class="section-title fade-in">Projects</h2>
-        <div class="projects-grid">
 
-          <article class="project-card fade-in">
+        <h3 class="projects-group-title fade-in">Work tools</h3>
+        <p class="projects-group-desc fade-in">Data management and analysis tools for ecological monitoring and fieldwork.</p>
+        <div class="projects-grid">
+          <article class="project-card fade-in" id="project-phenology">
             <div class="project-icon" aria-hidden="true">🌿</div>
             <h3>Mountain Parks Phenology Analysis</h3>
-            <p>
-              Tool for analyzing alpine phenology camera data collected across Canada's mountain national parks.
-              Developed reproducible workflows for processing PhenoCam time-series imagery and
-              extracting seasonal parameters using CNN-based image segmentation and pixel analysis. 
-              Includes double-click launchers and a workflow wizard so the field team can run it without typing commands. The demo below shows the Streamlit Data Explorer: GAM curve fitting, seasonal parameters and year-to-year trends.
-            </p>
+            <p>Workflows that turn alpine PhenoCam images from the mountain parks into green-up and senescence dates, using a CNN to find the vegetation in each photo.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Built on the PhenoAI package, with a custom image segmentation model, double-click launchers and a workflow wizard so the field team can run it without typing commands. A Streamlit Data Explorer fits GAMs in R (mgcv), picks k automatically, and exports seasonal parameters and year-to-year trends.</p>
+            </details>
             <div class="project-tags">
               <span class="tag">Python</span>
               <span class="tag">Streamlit</span>
-              <span class="tag">PhenoAI</span>
-              <span class="tag">PhenoCams</span>
+              <span class="tag">R (mgcv)</span>
               <span class="tag">CNN / Image Segmentation</span>
+              <span class="tag">PhenoCams</span>
             </div>
             <div class="project-links">
-              <button class="project-link project-demo-btn" onclick="openDemo('phenology')">View Streamlit App Demo →</button>
+              <button class="project-link project-demo-btn" onclick="openDemo('phenology')">View Demo →</button>
             </div>
           </article>
-
-          <article class="project-card fade-in">
+          <article class="project-card fade-in" id="project-pika">
             <div class="project-icon" aria-hidden="true">🐾</div>
             <h3>Pika Spatial QAQC</h3>
-            <p>
-              The primary QA/QC tool used by the field team to validate visual survey datasheets for
-              pika and marmot observations in Banff, Yoho, and Kootenay national parks. Loads a cleaned
-              datasheet, auto-matches it to the correct transect waypoint file, and plots every
-              observation on an interactive map with a 10×10m grid so possible double counts jump out
-              visually. Automatically flags transect name mismatches, PointID typos, incomplete
-              observation fields, and missing survey-level info before the corrected datasheet is
-              exported. Replaced a two-script legacy workflow with a single interactive Shiny app. I also built
-              the project's Version Control, Seasonal Trends and Season Archive Shiny apps.
-            </p>
+            <p>The R Shiny app the field team uses to check pika and marmot survey datasheets, plotting every observation on a map so errors and double counts stand out.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Loads a cleaned datasheet, matches it to the right transect waypoint file, and flags transect name mismatches, PointID typos, incomplete observations and missing survey info before the corrected datasheet is exported. It replaced a two-script legacy workflow. I also built the project's Version Control, Seasonal Trends and Season Archive Shiny apps.</p>
+            </details>
             <div class="project-tags">
               <span class="tag">R Shiny</span>
               <span class="tag">Leaflet</span>
               <span class="tag">QA/QC Pipelines</span>
               <span class="tag">Spatial Data</span>
-              <span class="tag">Ecological Monitoring</span>
             </div>
             <div class="project-links">
-              <button class="project-link project-demo-btn" onclick="openDemo('pika')">View Interactive Demo →</button>
+              <button class="project-link project-demo-btn" onclick="openDemo('pika')">View Demo →</button>
             </div>
           </article>
-
-          <article class="project-card fade-in">
+          <article class="project-card fade-in" id="project-timelapse">
             <div class="project-icon" aria-hidden="true">📷</div>
             <h3>Timelapse Classification QA/QC</h3>
-            <p>
-              An R Shiny app the field team uses to check remote camera images after they have been
-              classified in Timelapse. It reads the folder's Timelapse database, runs nearly 30 checks
-              (count totals, missing tags, people with age/sex counts, bear colour, camera servicing,
-              missing noon images and more) and works out camera effort. Flagged images open in a
-              built-in viewer that steps through the whole episode, so tags can be fixed and saved
-              straight back to the database, with every change listed for review.
-            </p>
+            <p>An R Shiny app that checks remote camera images after they are classified in Timelapse, and lets staff fix the tags straight in the image database.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Runs nearly 30 checks (count totals, missing tags, people with age/sex counts, bear colour, camera servicing, missing noon images and more) and works out camera effort. Flagged images open in a viewer that steps through the whole episode, and every saved change is listed for review.</p>
+            </details>
             <div class="project-tags">
               <span class="tag">R Shiny</span>
               <span class="tag">QA/QC Pipelines</span>
               <span class="tag">Camera Traps</span>
               <span class="tag">SQLite</span>
-              <span class="tag">Ecological Monitoring</span>
             </div>
             <div class="project-links">
-              <button class="project-link project-demo-btn" onclick="openDemo('timelapse')">View Interactive Demo →</button>
+              <button class="project-link project-demo-btn" onclick="openDemo('timelapse')">View Demo →</button>
             </div>
           </article>
-
-          <article class="project-card fade-in">
-            <div class="project-icon" aria-hidden="true">🏃</div>
-            <h3>Endurance Athlete Training Tracker</h3>
-            <p>
-              A personal training log and analytics platform for endurance athletes, built as both a
-              web app and a native mobile companion app. Dashboard with volume charts and goal
-              tracking, a training calendar, race calendar/results, a custom nutrition/fueling
-              database, and a pace calculator. Syncs activities from Strava, with Google sign-in and a
-              shared Firebase backend so data stays in sync in real time across web and
-              mobile. The mobile app is built with React Native and Expo, distributed via EAS Build. 
-            </p>
-            <div class="project-tags">
-              <span class="tag">Web App</span>
-              <span class="tag">React Native</span>
-              <span class="tag">Expo</span>
-              <span class="tag">Data Visualization</span>
-              <span class="tag">Strava API</span>
-              <span class="tag">Firebase</span>
-            </div>
-            <div class="project-links">
-              <a href="https://ultra-training-app-pearl.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer">Live App →</a>
-              <a href="https://github.com/mclairewrazej-goatgirl/Ultra-Training-App" class="project-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
-            </div>
-          </article>
-
-          <article class="project-card fade-in">
+          <article class="project-card fade-in" id="project-trailtime">
             <div class="project-icon" aria-hidden="true">🗺️</div>
-            <h3>Trail·Time — GPX/FIT Timestamp Viewer</h3>
-            <p>
-              A single-page browser tool for pinpointing exactly when you were at any point along a
-              recorded activity. Drop in a GPX or FIT track (e.g. exported from Strava or copied off a
-              Garmin device) and click anywhere on the map to see the timestamp, distance, elevation
-              climbed, and elapsed time at that point. This tool has been useful for planning fieldwork and 
-              backcountry trips. 
-            </p>
+            <h3>Trail·Time</h3>
+            <p>A browser tool that shows exactly when you were at any point along a recorded GPX or FIT track.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Drop in a track exported from Strava or copied off a Garmin and click anywhere on the map to see the timestamp, distance, elevation climbed and elapsed time at that point. It has been useful for planning fieldwork and backcountry trips. Includes a custom in-browser FIT parser and track smoothing, with nothing uploaded to a server.</p>
+            </details>
             <div class="project-tags">
               <span class="tag">JavaScript</span>
-              <span class="tag">Web App</span>
               <span class="tag">GPX / FIT Parsing</span>
-              <span class="tag">Personal Project</span>
+              <span class="tag">Fieldwork</span>
             </div>
             <div class="project-links">
               <a href="https://mclairewrazej-goatgirl.github.io/Trail-Time/" class="project-link" target="_blank" rel="noopener noreferrer">Live Demo →</a>
               <a href="https://github.com/mclairewrazej-goatgirl/Trail-Time" class="project-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
             </div>
           </article>
-
-          <article class="project-card fade-in">
+          <article class="project-card fade-in" id="project-gpx">
             <div class="project-icon" aria-hidden="true">📍</div>
             <h3>GPX Viewer</h3>
-            <p>
-              A single-page browser tool for checking GPS files after a field day. Load one or more
-              GPX, KML or KMZ files to see their tracks, routes and waypoints on a choice of base maps,
-              with distance, duration and elevation stats. Click anywhere to copy coordinates in
-              latitude/longitude or UTM, add, edit or delete waypoints, and export everything back
-              out as GPX or KML. Files never leave your computer.
-            </p>
+            <p>A browser tool for checking GPS files after a field day: tracks, routes and waypoints on a map, with coordinates you can copy.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Load one or more GPX, KML or KMZ files on a choice of base maps, with distance, duration and elevation stats. Click anywhere to copy latitude/longitude or UTM, add, edit or delete waypoints, and export back out as GPX or KML. Files never leave your computer.</p>
+            </details>
             <div class="project-tags">
               <span class="tag">JavaScript</span>
               <span class="tag">Leaflet</span>
               <span class="tag">GPX / KML / KMZ</span>
               <span class="tag">UTM Coordinates</span>
-              <span class="tag">Fieldwork</span>
             </div>
             <div class="project-links">
               <a href="https://mclairewrazej-goatgirl.github.io/GPX-Viewer/" class="project-link" target="_blank" rel="noopener noreferrer">Live Demo →</a>
               <a href="https://github.com/mclairewrazej-goatgirl/GPX-Viewer" class="project-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
             </div>
           </article>
-
-          <article class="project-card fade-in">
+          <article class="project-card fade-in" id="project-foldercompare">
             <div class="project-icon" aria-hidden="true">🗂️</div>
             <h3>Folder Compare</h3>
-            <p>
-              A Windows desktop tool for checking that camera photos or .wav sound recordings were
-              copied safely, for example from a memory card or an old drive to their new home. Pick two
-              folders and it shows which files are missing from each, plus possible duplicates, matching
-              files by name and size without ever changing them. Saves a PDF report with an optional
-              R script for copying, moving or deleting files after a full content check.
-            </p>
+            <p>A Windows tool that checks camera photos or sound recordings were copied safely, by showing which files are missing from each of two folders.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Matches files by name and size without ever changing them, and also lists possible duplicates. Saves a PDF report with an optional R script for copying, moving or deleting files after a full content check.</p>
+            </details>
             <div class="project-tags">
               <span class="tag">Python</span>
               <span class="tag">Desktop App</span>
               <span class="tag">R</span>
               <span class="tag">Data Management</span>
-              <span class="tag">Fieldwork</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/mclairewrazej-goatgirl/Folder-Compare" class="project-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
             </div>
           </article>
+        </div>
 
-          <article class="project-card fade-in">
-            <div class="project-icon" aria-hidden="true">🚌</div>
-            <h3>Commuter App</h3>
-            <p>
-              A custom web app for tracking commuting days. The app allows users to simply
-              track which days they commuted into the office on their phone or computer and then 
-              helps populate a standardized commuting form at the end of each month or quarter. To 
-              check out a demo of the app, follow the link below. 
-            </p>
+        <h3 class="projects-group-title fade-in">Personal projects</h3>
+        <p class="projects-group-desc fade-in">Apps I built for ultra running and everyday life.</p>
+        <div class="projects-grid">
+          <article class="project-card fade-in" id="project-training">
+            <div class="project-icon" aria-hidden="true">🏃</div>
+            <h3>Endurance Athlete Training Tracker</h3>
+            <p>A training log and analytics app for endurance athletes, as a web app and a native mobile app that stay in sync.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Dashboard with volume charts and goal tracking, a training calendar, race calendar and results, a fueling database and a pace calculator. Imports activities from Strava, with Google sign-in and a shared Firebase backend. The mobile app is built with React Native and Expo and distributed with EAS Build.</p>
+            </details>
             <div class="project-tags">
-              <span class="tag">React</span>
-              <span class="tag">Web App</span>
-              <span class="tag">Vercel</span>
-              <span class="tag">Supabase</span>
+              <span class="tag">React Native</span>
+              <span class="tag">Expo</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Strava API</span>
             </div>
             <div class="project-links">
-              <button class="project-link project-demo-btn" onclick="openDemo('commuter')">View Commuter App Demo →</button>
+              <a href="https://ultra-training-app-pearl.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer">Live App →</a>
+              <a href="https://github.com/mclairewrazej-goatgirl/Ultra-Training-App" class="project-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
             </div>
           </article>
-
-          <article class="project-card fade-in">
+          <article class="project-card fade-in" id="project-commuter">
+            <div class="project-icon" aria-hidden="true">🚌</div>
+            <h3>Commuter App</h3>
+            <p>A web app for logging which days I commute to the office, which fills in the commuting allowance form at the end of each month or quarter.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Tap a day, tap Yes or No, and the colour-coded month view keeps track. One click exports a pre-filled Excel record for payroll. Built with React, Vite and Tailwind, with a Supabase backend.</p>
+            </details>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">Vercel</span>
+            </div>
+            <div class="project-links">
+              <button class="project-link project-demo-btn" onclick="openDemo('commuter')">View Demo →</button>
+            </div>
+          </article>
+          <article class="project-card fade-in" id="project-cm100">
             <div class="project-icon" aria-hidden="true">🏔️</div>
             <h3>CM100 Crew Planner</h3>
-            <p>
-              A race day planning and live tracking app I built for my crew ahead of the
-              Crazy Mountain 100 ultra marathon. Manages the fuel plan, pacing targets, gear checklists,
-              and aid station logistics, and lets crew members sync updates live via the GitHub Gist API.
-              Installs as an offline-first PWA so it works with zero signal on course and then syncs when
-              you reconnect with wifi or a cellular network.
-            </p>
+            <p>A race-day planning and live tracking app I built for my crew at the Crazy Mountain 100 ultra marathon.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Manages the fuel plan, pacing targets, gear checklists and aid station logistics, and crew members sync updates live through the GitHub Gist API. It installs as an offline-first PWA, so it works with no signal on course and syncs when you reconnect.</p>
+            </details>
             <div class="project-tags">
               <span class="tag">JavaScript</span>
               <span class="tag">PWA</span>
               <span class="tag">Offline-First</span>
-              <span class="tag">Web App</span>
-              <span class="tag">Personal Project</span>
             </div>
             <div class="project-links">
               <a href="https://mclairewrazej-goatgirl.github.io/cm100-crew" class="project-link" target="_blank" rel="noopener noreferrer">Live Demo →</a>
               <a href="https://github.com/mclairewrazej-goatgirl/cm100-crew" class="project-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
             </div>
           </article>
-
         </div>
       </div>
     </section>
@@ -419,7 +290,11 @@
             <span class="tag">QA/QC Pipelines</span>
             <span class="tag">Time Series</span>
             <span class="tag">Image Segmentation</span>
+            <span class="tag">CNNs / Deep Learning</span>
+            <span class="tag">Pandas / NumPy</span>
             <span class="tag">Web API</span>
+            <span class="tag">Camera Traps &amp; ARUs</span>
+            <span class="tag">Phenology Analysis</span>
         
             <span class="tag">JavaScript</span>
             <span class="tag">TypeScript</span>
@@ -447,6 +322,7 @@
               <ul>
                 <li>Lead development of scalable data workflows, QA/QC systems, and data management for alpine phenology and pika monitoring projects</li>
                 <li>Built an R Shiny QA/QC app that checks remote camera classifications from Timelapse and lets staff fix tags directly in the image database</li>
+                <li>Built browser tools for checking field GPS data (<a href="#project-trailtime">Trail·Time</a>, <a href="#project-gpx">GPX Viewer</a>) and a desktop tool for verifying copied image and audio files (<a href="#project-foldercompare">Folder Compare</a>)</li>
                 <li>Build pipelines for PhenoCam image processing and time-series analysis</li>
                 <li>Trained and applied CNN-based image segmentation models for vegetation classification, integrating outputs into the PhenoAI phenology analysis workflow</li>
                 <li>Contributing to workflows within the PhenoAI package</li>
@@ -507,73 +383,11 @@
 
         <div class="resume-block fade-in">
           <h3 class="resume-block-title">Personal Projects</h3>
-          <div class="resume-entries">
-            <div class="resume-entry">
-              <div class="resume-entry-header">
-                <div>
-                  <h4 class="resume-entry-org">CM100 Crew Planner</h4>
-                  <p class="resume-entry-role">Web App</p>
-                </div>
-              </div>
-              <ul>
-                <li>Built a race day planning and live tracking app for crewing the Crazy Mountain 100 ultra marathon</li>
-                <li>Manages fuel plans, pacing, gear checklists, and aid station logistics, with live crew sync via the GitHub Gist API</li>
-                <li>Installable as an offline-first Progressive Web App using a service worker for full offline access on course</li>
-              </ul>
-            </div>
-            <div class="resume-entry">
-              <div class="resume-entry-header">
-                <div>
-                  <h4 class="resume-entry-org">Commuter App</h4>
-                  <p class="resume-entry-role">Web App</p>
-                </div>
-              </div>
-              <ul>
-                <li>Built a web app to track daily commuting days</li>
-                <li>Generates pre-filled monthly commuting allowance records in Excel format for payroll submission</li>
-                <li>Built with React, Vite, Tailwind, and Supabase</li>
-              </ul>
-            </div>
-            <div class="resume-entry">
-              <div class="resume-entry-header">
-                <div>
-                  <h4 class="resume-entry-org">Ultra Training App</h4>
-                  <p class="resume-entry-role">Web App &amp; React Native Mobile App</p>
-                </div>
-              </div>
-              <ul>
-                <li>Built a full-featured training log and analytics platform: dashboard with volume charts and goal tracking, training calendar, race calendar/results, nutrition database, and pace calculator</li>
-                <li>Extended the web app with a native mobile companion app (React Native / Expo, distributed via EAS Build) sharing a common Firebase/Firestore backend for real-time cross-device sync</li>
-                <li>Implemented Google sign-in (Firebase Auth + OAuth) and Strava API integration to import activities automatically</li>
-                <li>Deployed with Vercel (web) and EAS (iOS/Android), including OTA updates for the mobile app</li>
-              </ul>
-            </div>
-            <div class="resume-entry">
-              <div class="resume-entry-header">
-                <div>
-                  <h4 class="resume-entry-org">Trail·Time</h4>
-                  <p class="resume-entry-role">GPX/FIT Timestamp Viewer (Web App)</p>
-                </div>
-              </div>
-              <ul>
-                <li>Built a browser-based tool to look up the exact timestamp, distance, and elevation at any point along a recorded GPS activity</li>
-                <li>Wrote a custom in-browser parser for the binary FIT format alongside GPX parsing, with no server-side processing or file upload required</li>
-                <li>Implemented track smoothing for distance/elevation-gain calculations to match platforms like Strava more closely than raw point-to-point summation</li>
-              </ul>
-            </div>
-            <div class="resume-entry">
-              <div class="resume-entry-header">
-                <div>
-                  <h4 class="resume-entry-org">GPX Viewer</h4>
-                  <p class="resume-entry-role">GPS File Viewer and Editor (Web App)</p>
-                </div>
-              </div>
-              <ul>
-                <li>Built a browser-based viewer for GPX, KML and KMZ files with multiple base maps, track statistics and coordinates in both lat/long and UTM</li>
-                <li>Added waypoint editing (by typing coordinates or clicking the map) and export to GPX or KML, all processed locally in the browser</li>
-              </ul>
-            </div>
-          </div>
+          <ul class="resume-project-list">
+            <li><a href="#project-training">Endurance Athlete Training Tracker</a>: training log and analytics web app with a React Native mobile companion, Firebase sync and Strava import</li>
+            <li><a href="#project-cm100">CM100 Crew Planner</a>: offline-first PWA for race-day crew planning with live sync</li>
+            <li><a href="#project-commuter">Commuter App</a>: commute logger that exports pre-filled Excel allowance forms (React, Supabase)</li>
+          </ul>
         </div>
 
         <div class="resume-block fade-in">
@@ -587,6 +401,10 @@
                 </div>
                 <span class="resume-entry-date">Sep 2021 – Jun 2024</span>
               </div>
+              <ul>
+                <li>Thesis on the impacts of recreational disturbance on mountain goats in Banff and Yoho national parks, using camera traps for behaviour and hair cortisol for physiological stress.
+                  <a href="https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0444032" class="thesis-link" target="_blank" rel="noopener noreferrer">Read MSc thesis →</a></li>
+              </ul>
             </div>
             <div class="resume-entry">
               <div class="resume-entry-header">
@@ -596,6 +414,9 @@
                 </div>
                 <span class="resume-entry-date">Sep 2014 – Jun 2019</span>
               </div>
+              <ul>
+                <li>Coursework included ecology, research methods, statistics, human osteology and primatology</li>
+              </ul>
             </div>
           </div>
         </div>
