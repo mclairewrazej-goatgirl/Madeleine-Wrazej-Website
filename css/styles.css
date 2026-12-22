@@ -2626,3 +2626,16 @@ body {
 }
 .project-card > p { flex-grow: 0; }
 .project-more { flex-grow: 1; }
+.project-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--accent-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+}
+.project-icon svg { width: 24px; height: 24px; }
+.projects-group-title + .projects-grid { margin-top: 16px; }
