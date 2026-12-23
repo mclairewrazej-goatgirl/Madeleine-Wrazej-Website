@@ -2639,3 +2639,6 @@ body {
 }
 .project-icon svg { width: 24px; height: 24px; }
 .projects-group-title + .projects-grid { margin-top: 16px; }
+.project-link-note { color: var(--text-muted); font-size: 0.875rem; font-style: italic; }
+.project-more ul { margin: 8px 0 0; padding-left: 16px; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; }
+.project-more li + li { margin-top: 6px; }

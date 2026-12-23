@@ -86,7 +86,7 @@
             <p>Workflows that turn alpine PhenoCam images from the mountain parks into green-up and senescence dates, using a CNN to find the vegetation in each photo.</p>
             <details class="project-more">
               <summary>More</summary>
-              <p>Built on the PhenoAI package, with a custom image segmentation model, double-click launchers and a workflow wizard so the field team can run it without typing commands. A Streamlit Data Explorer fits GAMs in R (mgcv), picks k automatically, and exports seasonal parameters and year-to-year trends.</p>
+              <p>Built on the PhenoAI package, with a custom image segmentation model and a set of double-click tools so the field team never types a command: a yearly setup tool, an image date check against the camera servicing database, an image renamer, a workflow wizard with ROI picking and camera-shift correction, and a wizard for labelling images and training the segmentation model. A Streamlit Data Explorer fits GAMs in R (mgcv), picks k automatically, and exports seasonal parameters and year-to-year trends.</p>
             </details>
             <div class="project-tags">
               <span class="tag">Python</span>
@@ -123,7 +123,7 @@
             <p>An R Shiny app that checks remote camera images after they are classified in Timelapse, and lets staff fix the tags straight in the image database.</p>
             <details class="project-more">
               <summary>More</summary>
-              <p>Runs nearly 30 checks (count totals, missing tags, people with age/sex counts, bear colour, camera servicing, missing noon images and more) and works out camera effort. Flagged images open in a viewer that steps through the whole episode, and every saved change is listed for review.</p>
+              <p>Runs nearly 30 checks (count totals, missing tags, people with age/sex counts, bear colour, camera servicing, missing noon images and more) and works out camera effort. Flagged images open in a viewer that steps through the whole episode, and every saved change is listed for review. It also has a dog on/off-leash review that uses MegaDetector's detections to find missed dogs, a Species folders tab where the team fixes images sorted into the wrong species folder and tracks who is checking which folder, and a trial Season Summary app.</p>
             </details>
             <div class="project-tags">
               <span class="tag">R Shiny</span>
@@ -141,7 +141,7 @@
             <p>A browser tool that shows exactly when you were at any point along a recorded GPX or FIT track.</p>
             <details class="project-more">
               <summary>More</summary>
-              <p>Drop in a track exported from Strava or copied off a Garmin and click anywhere on the map to see the timestamp, distance, elevation climbed and elapsed time at that point. It has been useful for planning fieldwork and backcountry trips. Includes a custom in-browser FIT parser and track smoothing, with nothing uploaded to a server.</p>
+              <p>Drop in a track exported from Strava or copied off a Garmin and click anywhere on the map, or drag the scrubber, to see the timestamp, distance, elevation climbed and elapsed time at that point, in km or miles. It has been useful for planning fieldwork and backcountry trips. Includes a custom in-browser FIT parser and track smoothing, with nothing uploaded to a server.</p>
             </details>
             <div class="project-tags">
               <span class="tag">JavaScript</span>
@@ -190,6 +190,23 @@
               <a href="https://github.com/mclairewrazej-goatgirl/Folder-Compare" class="project-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
             </div>
           </article>
+          <article class="project-card fade-in" id="project-intro-git">
+            <div class="project-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></div>
+            <h3>Intro to Git &amp; GitHub Handbook</h3>
+            <p>A step-by-step handbook I wrote to move my monitoring team onto Git and GitHub, written for people with no coding or Git experience.</p>
+            <details class="project-more">
+              <summary>More</summary>
+              <p>Covers setting up the team's GitHub organization, installing Git, signing in, and using it from RStudio and Python (VS Code and Jupyter) on locked-down Windows work computers. It includes everyday workflows, a troubleshooting guide, an admin guide for the team lead, hands-on practice exercises with made-up pika survey data in R and Python, and bonus guides on Shiny apps, GitHub Pages and double-click launchers. The repo is private to the team.</p>
+            </details>
+            <div class="project-tags">
+              <span class="tag">Git / GitHub</span>
+              <span class="tag">Training</span>
+              <span class="tag">R / RStudio</span>
+              <span class="tag">Python</span>
+              <span class="tag">Documentation</span>
+            </div>
+            <div class="project-links"><span class="project-link-note">Private team repo</span></div>
+          </article>
         </div>
 
         <h3 class="projects-group-title fade-in">Personal projects</h3>
@@ -197,16 +214,23 @@
           <article class="project-card fade-in" id="project-training">
             <div class="project-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></svg></div>
             <h3>Endurance Athlete Training Tracker</h3>
-            <p>A training log and analytics app for endurance athletes, as a web app and a native mobile app that stay in sync.</p>
+            <p>A training log and analytics app for endurance athletes, with an AI training coach and training plans imported straight from a PDF. Runs as a web app and a native mobile app that stay in sync.</p>
             <details class="project-more">
               <summary>More</summary>
-              <p>Dashboard with volume charts and goal tracking, a training calendar, race calendar and results, a fueling database and a pace calculator. Imports activities from Strava, with Google sign-in and a shared Firebase backend. The mobile app is built with React Native and Expo and distributed with EAS Build.</p>
+              <ul>
+                <li><strong>AI coach:</strong> weekly check-ins with a Claude-powered coach that reads my heart rate zones, volume, races and planned workouts, and suggests plan changes that only reach the calendar when I tap Apply</li>
+                <li><strong>Plan upload:</strong> upload a training plan PDF and it becomes workouts on the calendar, converted to km and lined up with a race or start date, with a week-by-week preview before saving</li>
+                <li><strong>Stats and goals:</strong> heart rate zones, week/month/year comparisons, and weekly goals that follow the plan</li>
+                <li><strong>Races:</strong> race pages with fuel plans, results and registration reminders</li>
+                <li>Strava import, Google sign-in and Firebase sync; the mobile app uses React Native and Expo</li>
+              </ul>
             </details>
             <div class="project-tags">
+              <span class="tag">Claude API</span>
               <span class="tag">React Native</span>
-              <span class="tag">Expo</span>
               <span class="tag">Firebase</span>
               <span class="tag">Strava API</span>
+              <span class="tag">Vercel</span>
             </div>
             <div class="project-links">
               <a href="https://ultra-training-app-pearl.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer">Live App →</a>
@@ -236,7 +260,7 @@
             <p>A race-day planning and live tracking app I built for my crew at the Crazy Mountain 100 ultra marathon.</p>
             <details class="project-more">
               <summary>More</summary>
-              <p>Manages the fuel plan, pacing targets, gear checklists and aid station logistics, and crew members sync updates live through the GitHub Gist API. It installs as an offline-first PWA, so it works with no signal on course and syncs when you reconnect.</p>
+              <p>Manages the fuel plan with per-leg carb, sodium and water targets, pacing, gear and shopping lists, and aid station logistics, with a crew-only Quick Check summary for each aid station. Crew members sync updates live through the GitHub Gist API, and logging an actual arrival shifts the ETAs for every station after it. It installs as an offline-first PWA, so it works with no signal on course and syncs when you reconnect.</p>
             </details>
             <div class="project-tags">
               <span class="tag">JavaScript</span>
@@ -328,6 +352,7 @@
                 <li>Contributing to workflows within the PhenoAI package</li>
                 <li>Apply various statistical modelling methods (e.g. GAMs and GLMMs) for ecological analyses</li>
                 <li>Lead preparation of scientific reports</li>
+                <li>Set up the team's GitHub organization and wrote an <a href="#project-intro-git">Intro to Git &amp; GitHub handbook</a> to train staff with no coding background</li>
                 <li>Responsible for training staff, field logistics, and fieldwork across various ecological monitoring projects</li>
               </ul>
             </div>
@@ -384,7 +409,7 @@
         <div class="resume-block fade-in">
           <h3 class="resume-block-title">Personal Projects</h3>
           <ul class="resume-project-list">
-            <li><a href="#project-training">Endurance Athlete Training Tracker</a>: training log and analytics web app with a React Native mobile companion, Firebase sync and Strava import</li>
+            <li><a href="#project-training">Endurance Athlete Training Tracker</a>: training log and analytics web app with an AI coach, PDF plan import, a React Native mobile companion, Firebase sync and Strava import</li>
             <li><a href="#project-cm100">CM100 Crew Planner</a>: offline-first PWA for race-day crew planning with live sync</li>
             <li><a href="#project-commuter">Commuter App</a>: commute logger that exports pre-filled Excel allowance forms (React, Supabase)</li>
           </ul>
